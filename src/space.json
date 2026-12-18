@@ -1,0 +1,8 @@
+{
+  "description": "追星应援手帐，记录喜欢的人、活动日程、应援打卡、周边收藏和心情日记。",
+  "entry": "client/dist/index.html",
+  "name": "推活应援手帐",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "tui-huo-ying-yuan-shou-zhang"
+}

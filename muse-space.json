@@ -1,0 +1,16 @@
+{
+  "spec": "1",
+  "name": "推活应援手帐",
+  "version": "1.0.0",
+  "category": "生活",
+  "tags": [
+    "追星",
+    "应援",
+    "打卡",
+    "手帐",
+    "倒计时"
+  ],
+  "summary": "记喜欢的人、活动倒计时、打卡、周边和心情日记。",
+  "requiredApps": [],
+  "cover": "screenshots/01.png"
+}
